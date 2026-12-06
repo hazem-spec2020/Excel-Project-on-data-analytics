@@ -37,7 +37,7 @@ Welcome! This repository serves as a comprehensive showcase of data analysis cap
   * Automated ETL pipeline using **Power Query** (unpivoting, merging datasets, data hygiene).
   * Relational Data Model established inside **Power Pivot**.
   * Custom **DAX Calculated Columns & Measures** for advanced metrics (e.g., Median Salary by Skill, Country-level Benchmarks).
-* **[📁 View Project 2 Folder & Documentation]([./Project-2-Salary-Analysis](https://github.com/hazem-spec2020/Excel-Project-on-data-analytics/blob/main/PROJECT%202/readme2.md))**
+* **[📁 View Project 2 Folder & Documentation](/PROJECT%202/readme2.md)**
 
 ---
 
