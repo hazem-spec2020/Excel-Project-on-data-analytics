@@ -26,7 +26,7 @@ Welcome! This repository serves as a comprehensive showcase of data analysis cap
   * Interactive KPI cards and dynamic PivotCharts.
   * Multi-field slicers for real-time filtering across roles and regions.
   * Dynamic lookup logic using modern lookup functions (`XLOOKUP`).
-* **[📁 View Project 1 Folder & Documentation](./Project-1-Salary-Dashboard)**
+* **[📁 View Project 1 Folder & Documentation]([./Project-1-Salary-Dashboard](https://github.com/hazem-spec2020/Excel-Project-on-data-analytics/blob/main/PROJECT%201/readme1.md))**
 
 ---
 
@@ -37,7 +37,7 @@ Welcome! This repository serves as a comprehensive showcase of data analysis cap
   * Automated ETL pipeline using **Power Query** (unpivoting, merging datasets, data hygiene).
   * Relational Data Model established inside **Power Pivot**.
   * Custom **DAX Calculated Columns & Measures** for advanced metrics (e.g., Median Salary by Skill, Country-level Benchmarks).
-* **[📁 View Project 2 Folder & Documentation](./Project-2-Salary-Analysis)**
+* **[📁 View Project 2 Folder & Documentation]([./Project-2-Salary-Analysis](https://github.com/hazem-spec2020/Excel-Project-on-data-analytics/blob/main/PROJECT%202/readme2.md))**
 
 ---
 
