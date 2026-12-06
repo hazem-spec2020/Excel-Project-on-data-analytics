@@ -57,7 +57,7 @@ This repository reflects hands-on completion of comprehensive coursework in Exce
 
 ## 🤝 Contact & Connect
 
-* **Portfolio Maintainer:** [Your Name]
-* **LinkedIn:** [Link to your LinkedIn Profile]
-* **Email:** [Your Email Address]
-* **Location:** [Your Location / Remote Ready]
+* **Portfolio Maintainer:** Hazem Saeed Rezk
+* **LinkedIn:** www.linkedin.com/in/hazemsaeed
+* **Email:** hhazemssaeed@gmail.com
+* **Location:** Alexandria-Egypt / Remote Ready
