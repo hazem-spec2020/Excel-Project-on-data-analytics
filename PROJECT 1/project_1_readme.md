@@ -4,6 +4,7 @@
 This project focuses on converting raw, multi-attribute data analyst compensation records into an **interactive executive dashboard** in Microsoft Excel. The goal of this analysis is to provide job seekers, hiring managers, and recruiters with clear insights into salary distributions, top-paying job titles, and geographical compensation benchmarks across the data analytics domain.
 
 ---
+![alt text](<project_1(data science salary calaculator).gif>)
 
 ## 🎯 Business Problem & Key Questions
 Understanding salary trends within the data ecosystem can be overwhelming due to variations in role titles, remote work options, experience levels, and locations. This dashboard answers critical career and market questions:
@@ -60,14 +61,6 @@ Project-1-Salary-Dashboard/
 
 ---
 
-## 📸 Dashboard Preview
-*(Add a screenshot of your interactive dashboard here)*
-```text
-![Salary Dashboard Preview](assets/dashboard_preview.png)
-```
-
----
-
 ## 🚀 How to Use
 1. Clone or download this repository.
 2. Open `Data_Job_Salary_Dashboard.xlsx` in **Microsoft Excel 2016 or newer** (for `XLOOKUP` compatibility).
@@ -76,6 +69,7 @@ Project-1-Salary-Dashboard/
 ---
 
 ## 👤 Author
-- **Portfolio Owner:** [Your Name]
-- **LinkedIn:** [Your LinkedIn Profile]
-- **Email:** [Your Email]
+* **Portfolio Maintainer:** Hazem Saeed Rezk
+* **LinkedIn:** www.linkedin.com/in/hazemsaeed
+* **Email:** hhazemssaeed@gmail.com
+* **Location:** Alexandria-Egypt / Remote Ready
