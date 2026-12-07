@@ -1,89 +1,88 @@
-# 📈 Project 2: Advanced Salary Analysis & Data Pipeline (Power Query & DAX)
+# 📈 Project #2: Advanced Salary & Skill Analysis (Power Query, DAX & Dynamic Reporting)
+
+> An end-to-end business intelligence study analyzing global tech compensation, skill demand, and market trends using Microsoft Excel, Power Query (ETL), and Power Pivot (DAX).
+
+---
 
 ## 📌 Executive Summary
 
-This project establishes an **end-to-end analytical pipeline** built within Microsoft Excel using **Power Query** for automated ETL (Extract, Transform, Load) and **Power Pivot (DAX)** for relational data modeling and analytical metric calculations. The analysis processes multi-table tech job market datasets to discover compensation trends, evaluate skill-to-salary correlations, and measure global compensation dynamics.
+This project delivers an interactive data analysis of data analytics and engineering job postings. The goal was to identify high-value technical skills, evaluate how skill density impacts salary across key titles, and benchmark global compensation (focused on US vs. UAE markets).
 
+<figure align="center">
 ![\visuals\project_2( skill data analysis).gif](https://github.com/hazem-spec2020/Excel-Project-on-data-analytics/blob/main/PROJECT%202/visuals/project_2(%20skill%20data%20analysis).gif)
 
-## 🎯 Business Objectives
+    
+  <figcaption><i>Figure 1: Executive Dashboard — Dual-axis Combo Chart mapping median salary against skill demand likelihood.</i></figcaption>
+</figure>
 
-1. **Automate Data Integration:** Clean, transform, and merge disparate raw datasets (Job Postings, Skills Mapping, Company Demographics) into a single analytical engine.
-2. **Quantify Skill Value:** Compute median compensation metrics for specific data roles (e.g., Data Analyst, Data Engineer, Data Scientist) based on required skill combinations.
-3. **Regional Benchmarking:** Analyze geographic salary disparities to identify high-value international and domestic markets.
-4. **Scalable Data Architecture:** Transition from traditional Excel cell formulas to an optimized, in-memory **Data Model** using **DAX Measures** and **Star Schema Relationships**.
+---
 
-## 🛠️ Technical Stack & Excel Architecture
+## 🔑 Key Features & Technical Highlights
 
-* **ETL & Data Transformation:** Power Query Editor, M Code, Unpivoting Columns, Text/Date Normalization, Merge (Joins) & Append Operations.
-* **Data Modeling:** Power Pivot, Relational Schema Design (1-to-Many Relationships), Fact vs. Dimension Table Architecture.
-* **Analytical Expressions (DAX):** `CALCULATE`, `ALL`, `DIVIDE`, `SUM`, `AVERAGE`, `MEDIAN`, `FILTER`, Explicit Measures, Calculated Columns.
-* **Reporting & Dashboards:** Power Pivot PivotTables, PivotCharts, Custom KPIs, Interactivity via Multi-Table Slicers.
+* **Automated Data Pipelines (ETL):** Cleaned, restructured, and transformed multi-table data using **Power Query** and custom **M Language** formulas.
+* **Dimensional Data Modeling:** Built a robust **Star Schema** with bi-directional relationships connecting job postings, skill lookups, and geographic dimensions.
+* **Custom DAX Measures:** Implemented dynamic calculations (`CALCULATE`, `DIVIDE`, `ALL`, `FILTER`) for salary medians, skill frequency ratios, and regional benchmarks.
+* **Interactive Visualizations:** Designed custom dual-axis combo charts, scatter plots with regression trendlines, horizontal ranking bars, and multi-slicer filtering controls.
 
-## 📁 Repository Structure
+---
 
-```
-Project-2-Salary-Analysis/
-│
-├── 📈 Salary_Analysis_PowerPivot_DAX.xlsx  # Main Data Model & Excel Workbook
-├── 📁 raw_data/                             # Source CSVs / Data Files
-├── 🖼️ assets/                               # Media & Visual Assets
-└── 📝 README.md                             # Technical Documentation
-```
+## 📊 Deep-Dive Visual Analysis
 
-## 🔄 Data Pipeline & ETL Workflow
+### 1. Market Skill Demand & Frequency
+Evaluates which technical tools appear most frequently in job descriptions across the global dataset.
 
-### 1. Extract & Clean (Power Query)
-* **Data Cleaning & Normalization:** Handled missing values, stripped whitespace, fixed inconsistent date formats, and removed duplicate job posting IDs.
-* **Unpivoting Skills:** Converted wide-format skill matrices into long-format relational tables for efficient filtering and joining.
-* **Merging Datasets:** Performed left outer joins between primary job postings and dimension lookup tables (Company Names, Country Codes, Skill Categories).
+<figure align="center">
+  <img src="assets/skill-demand-bar-chart.gif" alt="Market Skill Demand Bar Chart" width="100%">
+  <figcaption><i>Figure 2: Skill Frequency Ranking — Horizontal bar chart tracking requested skill volume across postings.</i></figcaption>
+</figure>
 
-```m
-// Sample M Code snippet for data transformation steps
-let
-    Source = Csv.Document(File.Contents("raw_job_postings.csv"),[Delimiter=",", Encoding=65001]),
-    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
-    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"salary_year_avg", type number}, {"job_posted_date", type date}}),
-    #"Filtered Blank Salaries" = Table.SelectRows(#"Changed Type", each ([salary_year_avg] <> null))
-in
-    #"Filtered Blank Salaries"
-```
+---
 
-### 2. Relational Modeling (Power Pivot)
-* Constructed a **Star Schema** with `Fact_JobPostings` at the center surrounded by dimensional tables (`Dim_Skills`, `Dim_Company`, `Dim_Location`).
-* Defined 1-to-Many ($1:*$) active relationships ensuring efficient filter context propagation across metrics.
+### 2. Compensation vs. Skill Density Correlation
+Analyzes whether requiring a higher number of technical skills correlates directly with increased pay across distinct job roles.
 
-### 3. DAX Metric Engineering
-Created explicit DAX measures to keep calculations optimized and scalable:
+<figure align="center">
+  <img src="assets/skills-vs-salary-scatter.gif" alt="Skills vs Salary Scatter Plot" width="100%">
+  <figcaption><i>Figure 3: Correlation Analysis — Scatter plot with linear regression trendlines mapping requested skill counts to median salary.</i></figcaption>
+</figure>
 
-* **Median Salary Measure:**
-  ```dax
-  Median Salary := MEDIAN(Fact_JobPostings[salary_year_avg])
-  ```
-* **Salary Premium vs. Market Average:**
-  ```dax
-  Salary Premium % := 
-  VAR OverallMedian = CALCULATE(MEDIAN(Fact_JobPostings[salary_year_avg]), ALL(Fact_JobPostings))
-  VAR CurrentMedian = [Median Salary]
-  RETURN
-      DIVIDE(CurrentMedian - OverallMedian, OverallMedian, 0)
-  ```
+---
 
-## 💡 Key Findings & Market Insights
+### 3. Regional Compensation Benchmarks (US vs. UAE)
+Presents cross-border salary comparisons for key roles, allowing granular filtering by job title and location.
 
-* **Top Salary Driver Skills:** Advanced data roles mentioning **Python**, **Spark**, and **Cloud Infrastructure (AWS/GCP)** commanded a **20-30% median salary premium** over roles requiring spreadsheet-only stacks.
-* **Remote Flexibility Advantage:** Fully remote data positions offered competitive median salaries that match top-tier tech hubs without requiring high-cost-of-living relocation.
-* **Data Engineer vs. Data Analyst Gap:** Data Engineering roles exhibited higher baseline starting salaries, whereas Senior Data Analyst roles with strong modeling (DAX/SQL) capabilities bridged the gap significantly.
+<figure align="center">
+  <img src="assets/regional-salary-benchmark.gif" alt="Regional Salary Benchmark Table" width="100%">
+  <figcaption><i>Figure 4: Regional Analysis — Multi-column Pivot Table comparing US vs. UAE median pay distributions.</i></figcaption>
+</figure>
 
-## 🚀 How to Run
+---
 
-1. Clone or download this repository.
-2. Open `Salary_Analysis_PowerPivot_DAX.xlsx` using **Microsoft Excel (Power Pivot enabled)**.
-3. Access **Power Query Editor** under Data > Queries & Connections to inspect transformation steps.
-4. Manage relations or view measures via Data > Go to Power Pivot Window.
+## 🛠️ Data Architecture & Methodology
 
-## 📬 Contact & Links
+### 1. Extract, Transform, Load (ETL) — Power Query & M
+* Standardized text formats, trimmed whitespace, and resolved missing values.
+* Unpivoted nested skill arrays to create normalized 1-to-many dimensional relationships.
+* Merged data streams into optimized fact and lookup tables.
 
-* **LinkedIn:** [Your Name](https://www.linkedin.com/in/your-profile)
-* **Email:** [your.email@example.com](mailto:your.email@example.com)
-* **GitHub Portfolio Root:** [Main Portfolio Repo](../README.md)
+### 2. Data Modeling & Measures — Power Pivot & DAX
+* Created explicit measures for **Median Pay**, **Skill Likelihood %**, and **Skill-to-Job Ratios**.
+* Optimized performance by replacing implicit Excel calculations with structured DAX formulas.
+
+---
+
+## 💡 Key Business Insights
+
+1. **High-ROI Skills:** SQL and Python lead in total posting volume while maintaining high median compensation across Data Analyst and Data Engineer roles.
+2. **Specialized Tools Premium:** Cloud platforms (AWS, Azure) and Spark demonstrate higher salary premiums relative to total job volume.
+3. **Skill Count Correlation:** Senior roles show a strong positive correlation between requested skill breadth and overall baseline pay.
+
+---
+
+## 📬 Contact & Connect
+
+If you have questions about this project or want to connect:
+
+* **LinkedIn:** [Hazem Saeed Rezk](https://www.linkedin.com/in/)
+* **GitHub:** [hazem-spec2020](https://github.com/hazem-spec2020)
+* **Email:** [hazemsaeedrezk@gmail.com](mailto:hazemsaeedrezk@gmail.com)
