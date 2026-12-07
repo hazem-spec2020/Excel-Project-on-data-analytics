@@ -4,7 +4,7 @@
 
 This project establishes an **end-to-end analytical pipeline** built within Microsoft Excel using **Power Query** for automated ETL (Extract, Transform, Load) and **Power Pivot (DAX)** for relational data modeling and analytical metric calculations. The analysis processes multi-table tech job market datasets to discover compensation trends, evaluate skill-to-salary correlations, and measure global compensation dynamics.
 
-![Project Preview](../assets/project2_demo.gif)
+!/project_2( skill data analysis).gif
 
 ## 🎯 Business Objectives
 
