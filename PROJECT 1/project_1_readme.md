@@ -69,6 +69,7 @@ Project-1-Salary-Dashboard/
 ---
 
 ## 👤 Author
-- **Portfolio Owner:** [Your Name]
-- **LinkedIn:** [Your LinkedIn Profile]
-- **Email:** [Your Email]
+* **Portfolio Maintainer:** Hazem Saeed Rezk
+* **LinkedIn:** www.linkedin.com/in/hazemsaeed
+* **Email:** hhazemssaeed@gmail.com
+* **Location:** Alexandria-Egypt / Remote Ready
