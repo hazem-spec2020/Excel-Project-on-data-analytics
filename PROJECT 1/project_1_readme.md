@@ -4,6 +4,7 @@
 This project focuses on converting raw, multi-attribute data analyst compensation records into an **interactive executive dashboard** in Microsoft Excel. The goal of this analysis is to provide job seekers, hiring managers, and recruiters with clear insights into salary distributions, top-paying job titles, and geographical compensation benchmarks across the data analytics domain.
 
 ---
+![alt text](<project_1(data science salary calaculator).gif>)
 
 ## 🎯 Business Problem & Key Questions
 Understanding salary trends within the data ecosystem can be overwhelming due to variations in role titles, remote work options, experience levels, and locations. This dashboard answers critical career and market questions:
