@@ -61,14 +61,6 @@ Project-1-Salary-Dashboard/
 
 ---
 
-## 📸 Dashboard Preview
-*(Add a screenshot of your interactive dashboard here)*
-```text
-![Salary Dashboard Preview](assets/dashboard_preview.png)
-```
-
----
-
 ## 🚀 How to Use
 1. Clone or download this repository.
 2. Open `Data_Job_Salary_Dashboard.xlsx` in **Microsoft Excel 2016 or newer** (for `XLOOKUP` compatibility).
