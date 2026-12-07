@@ -2,7 +2,9 @@
 
 
 [![alt text](<portfolio banner-1.gif>)
-](https://github.com/hazem-spec2020/Excel-Project-on-data-analytics/blob/main/Project%20Banner.gif?raw=true)Welcome! This repository serves as a comprehensive showcase of data analysis capabilities using **Microsoft Excel**, **Power Query**, **Power Pivot**, and **DAX**, structured around real-world data job market analysis based on Luke Barousse's Advanced Excel Analytics curriculum.
+](https://github.com/hazem-spec2020/Excel-Project-on-data-analytics/blob/main/Project%20Banner.gif?raw=true)
+
+Welcome! This repository serves as a comprehensive showcase of data analysis capabilities using **Microsoft Excel**, **Power Query**, **Power Pivot**, and **DAX**, structured around real-world data job market analysis based on Luke Barousse's Advanced Excel Analytics curriculum.
 ---
 
 ## 🛠️ Technical Skill Matrix
