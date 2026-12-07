@@ -19,6 +19,7 @@ This project delivers an interactive data analysis of data analytics and enginee
 
 * **Automated Data Pipelines (ETL):** Cleaned, restructured, and transformed multi-table data using **Power Query** and custom **M Language** formulas.
 * **Dimensional Data Modeling:** Built a robust **Star Schema** with bi-directional relationships connecting job postings, skill lookups, and geographic dimensions.
+![alt text](<pivot relations.png>)
 * **Custom DAX Measures:** Implemented dynamic calculations (`CALCULATE`, `DIVIDE`, `ALL`, `FILTER`) for salary medians, skill frequency ratios, and regional benchmarks.
 * **Interactive Visualizations:** Designed custom dual-axis combo charts, scatter plots with regression trendlines, horizontal ranking bars, and multi-slicer filtering controls.
 
@@ -40,8 +41,7 @@ Evaluates which technical tools appear most frequently in job descriptions acros
 Analyzes whether requiring a higher number of technical skills correlates directly with increased pay across distinct job roles.
 
 <figure align="center">
-  <img src="assets/skills-vs-salary-scatter.gif" alt="Skills vs Salary Scatter Plot" width="100%">
-  <figcaption><i>Figure 3: Correlation Analysis — Scatter plot with linear regression trendlines mapping requested skill counts to median salary.</i></figcaption>
+![alt text](<project2 salary per skill.gif>)  <figcaption><i>Figure 3: Correlation Analysis — Scatter plot with linear regression trendlines mapping requested skill counts to median salary.</i></figcaption>
 </figure>
 
 ---
@@ -50,7 +50,7 @@ Analyzes whether requiring a higher number of technical skills correlates direct
 Presents cross-border salary comparisons for key roles, allowing granular filtering by job title and location.
 
 <figure align="center">
-  <img src="assets/regional-salary-benchmark.gif" alt="Regional Salary Benchmark Table" width="100%">
+ ![alt text](<project_2( skill data analysis)-1.gif>)
   <figcaption><i>Figure 4: Regional Analysis — Multi-column Pivot Table comparing US vs. UAE median pay distributions.</i></figcaption>
 </figure>
 
