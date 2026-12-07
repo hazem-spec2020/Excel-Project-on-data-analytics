@@ -30,7 +30,7 @@ This project delivers an interactive data analysis of data analytics and enginee
 Evaluates which technical tools appear most frequently in job descriptions across the global dataset.
 
 <figure align="center">
-  <img src="assets/skill-demand-bar-chart.gif" alt="Market Skill Demand Bar Chart" width="100%">
+ ![alt text](<project_2( skill job analysis).gif>)
   <figcaption><i>Figure 2: Skill Frequency Ranking — Horizontal bar chart tracking requested skill volume across postings.</i></figcaption>
 </figure>
 
