@@ -9,7 +9,11 @@
 This project delivers an interactive data analysis of data analytics and engineering job postings. The goal was to identify high-value technical skills, evaluate how skill density impacts salary across key titles, and benchmark global compensation (focused on US vs. UAE markets).
 
 <figure align="center">
+
 ![Executive Dashboard](./visuals/project24.gif)
+
+<figcaption><i>Figure 1: Executive Dashboard — Dual-axis Combo Chart mapping median salary against skill demand likelihood.</i></figcaption>
+</figure>
   <figcaption><i>Figure 1: Executive Dashboard — Dual-axis Combo Chart mapping median salary against skill demand likelihood.</i></figcaption>
 </figure>
 
