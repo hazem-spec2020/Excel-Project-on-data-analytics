@@ -34,12 +34,10 @@ This project delivers an interactive data analysis of data analytics and enginee
 ### 1. Market Skill Demand & Frequency
 Evaluates which technical tools appear most frequently in job descriptions across the global dataset.
 
-<figure align="center">
 
-![Executive](./visuals/project21.gif)
+![Horizontal ranking of most frequently requested technical skills]](./visuals/project_21.gif)
 
-<figcaption>
-</figure>
+
   
 ---
 
