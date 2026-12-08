@@ -35,7 +35,11 @@ This project delivers an interactive data analysis of data analytics and enginee
 Evaluates which technical tools appear most frequently in job descriptions across the global dataset.
 
 <figure align="center">
- ![alt text](<project_2( skill job analysis).gif>)
+
+![Executive Dashboardd](./visuals/project21.gif)
+
+<figcaption><i>Figure 2: Executive Dashboard — Dual-axis Combo Chart mapping median salary against skill demand likelihood.</i></figcaption>
+</figure>
   <figcaption><i>Figure 2: Skill Frequency Ranking — Horizontal bar chart tracking requested skill volume across postings.</i></figcaption>
 </figure>
 
