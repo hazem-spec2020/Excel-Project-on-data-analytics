@@ -36,11 +36,9 @@ Evaluates which technical tools appear most frequently in job descriptions acros
 
 <figure align="center">
 
-![Executive Dashboardd](./visuals/project21.gif)
+![Executive Dashboard](./visuals/project21.gif)
 
-<figcaption><i>Figure 2: Executive Dashboard — Dual-axis Combo Chart mapping median salary against skill demand likelihood.</i></figcaption>
-</figure>
-  <figcaption><i>Figure 2: Skill Frequency Ranking — Horizontal bar chart tracking requested skill volume across postings.</i></figcaption>
+<figcaption><i>Figure 1: Executive Dashboard — Dual-axis Combo Chart mapping median salary against skill demand likelihood.</i></figcaption>
 </figure>
 
 ---
