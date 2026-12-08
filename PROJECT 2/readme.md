@@ -35,7 +35,7 @@ This project delivers an interactive data analysis of data analytics and enginee
 Evaluates which technical tools appear most frequently in job descriptions across the global dataset.
 
 
-![Horizontal ranking of most frequently requested technical skills]](./visuals/project_21.gif)
+![Horizontal ranking of most frequently requested technical skills](./visuals/project_21.gif)
 
 
   
