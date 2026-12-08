@@ -8,12 +8,10 @@
 
 This project delivers an interactive data analysis of data analytics and engineering job postings. The goal was to identify high-value technical skills, evaluate how skill density impacts salary across key titles, and benchmark global compensation (focused on US vs. UAE markets).
 
-<figure align="center">
 
 ![Executive Dashboard](./visuals/project22.gif)
 
-<figcaption><i>Figure 1: Executive Dashboard — Dual-axis Combo Chart mapping median salary against skill demand likelihood.</i></figcaption>
-</figure>
+## Figure 1: Executive Dashboard — Dual-axis Combo Chart mapping median salary against skill demand likelihood.
   
 
 ---
@@ -53,10 +51,8 @@ Analyzes whether requiring a higher number of technical skills correlates direct
 ### 3. Regional Compensation Benchmarks (US vs. UAE)
 Presents cross-border salary comparisons for key roles, allowing granular filtering by job title and location.
 
-<figure align="center">
  !(./visuals/project23.gif)
-  <figcaption><i>Figure 4: Regional Analysis — Multi-column Pivot Table comparing US vs. UAE median pay distributions.</i></figcaption>
-</figure>
+  # Figure 4: Regional Analysis — Multi-column Pivot Table comparing US vs. UAE median pay distributions.
 
 ---
 
