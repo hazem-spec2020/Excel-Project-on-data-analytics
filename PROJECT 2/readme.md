@@ -32,7 +32,7 @@ This project delivers an interactive data analysis of data analytics and enginee
 Evaluates which technical tools appear most frequently in job descriptions across the global dataset.
 
 
-![Horizontal ranking of most frequently requested technical skills](./visuals/project_21.gif)
+![Horizontal ranking of most frequently requested technical skills](./visuals/project21.gif)
 
 
   
@@ -42,7 +42,7 @@ Evaluates which technical tools appear most frequently in job descriptions acros
 Analyzes whether requiring a higher number of technical skills correlates directly with increased pay across distinct job roles.
 
 
-![Scatter plot of skill counts against median salary]((./visuals/project24.gif)) 
+![Scatter plot of skill counts against median salary](./visuals/project24.gif)
 # Figure 3: Correlation Analysis — Scatter plot with linear regression trendlines mapping requested skill counts to median salary. 
 
 
@@ -51,7 +51,7 @@ Analyzes whether requiring a higher number of technical skills correlates direct
 ### 3. Regional Compensation Benchmarks (US vs. UAE)
 Presents cross-border salary comparisons for key roles, allowing granular filtering by job title and location.
 
- !(./visuals/project23.gif)
+ ![US vs UAE median salary comparison](./visuals/project23.gif)
   # Figure 4: Regional Analysis — Multi-column Pivot Table comparing US vs. UAE median pay distributions.
 
 ---
