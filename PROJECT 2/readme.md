@@ -38,9 +38,9 @@ Evaluates which technical tools appear most frequently in job descriptions acros
 
 ![Executive](./visuals/project21.gif)
 
-<figcaption><i>Figure 1: Executive Dashboard — Dual-axis Combo Chart mapping median salary against skill demand likelihood.</i></figcaption>
+<figcaption>
 </figure>
-
+  
 ---
 
 ### 2. Compensation vs. Skill Density Correlation
