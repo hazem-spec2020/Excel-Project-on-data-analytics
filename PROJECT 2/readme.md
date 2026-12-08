@@ -84,3 +84,5 @@ If you have questions about this project or want to connect:
 * **LinkedIn:** [Hazem Saeed Rezk](https://www.linkedin.com/in/)
 * **GitHub:** [hazem-spec2020](https://github.com/hazem-spec2020)
 * **Email:** [hazemsaeedrezk@gmail.com](mailto:hazemsaeedrezk@gmail.com)
+* **Portfolio Maintainer:** Hazem Saeed Rezk
+* **Location:** Alexandria-Egypt / Remote Ready
