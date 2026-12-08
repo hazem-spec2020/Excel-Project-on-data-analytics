@@ -8,10 +8,11 @@
 
 This project delivers an interactive data analysis of data analytics and engineering job postings. The goal was to identify high-value technical skills, evaluate how skill density impacts salary across key titles, and benchmark global compensation (focused on US vs. UAE markets).
 
-<figure align="center">
-![project_2]([PROJECT 2/visuals/project_2( skill data analysis).gif](https://github.com/hazem-spec2020/Excel-Project-on-data-analytics/blob/main/PROJECT%202/visuals/project_2(%20skill%20data%20analysis).gif?raw=true))  
-  <figcaption><i>Figure 1: Executive Dashboard — Dual-axis Combo Chart mapping median salary against skill demand likelihood.</i></figcaption>
-</figure>
+
+![Executive Dashboard](./visuals/project22.gif)
+
+## Figure 1: Executive Dashboard — Dual-axis Combo Chart mapping median salary against skill demand likelihood.
+  
 
 ---
 
@@ -30,29 +31,28 @@ This project delivers an interactive data analysis of data analytics and enginee
 ### 1. Market Skill Demand & Frequency
 Evaluates which technical tools appear most frequently in job descriptions across the global dataset.
 
-<figure align="center">
- ![alt text](<project_2( skill job analysis).gif>)
-  <figcaption><i>Figure 2: Skill Frequency Ranking — Horizontal bar chart tracking requested skill volume across postings.</i></figcaption>
-</figure>
 
+![Horizontal ranking of most frequently requested technical skills](./visuals/project_21.gif)
+
+
+  
 ---
 
 ### 2. Compensation vs. Skill Density Correlation
 Analyzes whether requiring a higher number of technical skills correlates directly with increased pay across distinct job roles.
 
-<figure align="center">
-![alt text](<project2 salary per skill.gif>)  <figcaption><i>Figure 3: Correlation Analysis — Scatter plot with linear regression trendlines mapping requested skill counts to median salary.</i></figcaption>
-</figure>
+
+![Scatter plot of skill counts against median salary]((./visuals/project24.gif)) 
+# Figure 3: Correlation Analysis — Scatter plot with linear regression trendlines mapping requested skill counts to median salary. 
+
 
 ---
 
 ### 3. Regional Compensation Benchmarks (US vs. UAE)
 Presents cross-border salary comparisons for key roles, allowing granular filtering by job title and location.
 
-<figure align="center">
- ![alt text](<project_2( skill data analysis)-1.gif>)
-  <figcaption><i>Figure 4: Regional Analysis — Multi-column Pivot Table comparing US vs. UAE median pay distributions.</i></figcaption>
-</figure>
+ !(./visuals/project23.gif)
+  # Figure 4: Regional Analysis — Multi-column Pivot Table comparing US vs. UAE median pay distributions.
 
 ---
 
