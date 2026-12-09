@@ -57,9 +57,10 @@ This repository reflects hands-on completion of comprehensive coursework in Exce
 
 ---
 
-## 🤝 Contact & Connect
+**🤝let's Contact & Connect!**
 
 * **Portfolio Maintainer:** Hazem Saeed Rezk
-* **LinkedIn:** www.linkedin.com/in/hazemsaeed
-* **Email:** hhazemssaeed@gmail.com
+* **LinkedIn:** [Hazem Saeed Rezk](https://www.linkedin.com/in/)
+* **GitHub:** [hazem-spec2020](https://github.com/hazem-spec2020)
+* **Email:** [hazemsaeedrezk@gmail.com](mailto:hazemsaeedrezk@gmail.com)
 * **Location:** Alexandria-Egypt / Remote Ready

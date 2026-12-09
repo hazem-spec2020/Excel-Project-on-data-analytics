@@ -11,7 +11,7 @@ This project delivers an interactive data analysis of data analytics and enginee
 
 ![Executive Dashboard](./visuals/project22.gif)
 
-## Figure 1: Executive Dashboard — Dual-axis Combo Chart mapping median salary against skill demand likelihood.
+_Figure 1: Executive Dashboard — Dual-axis Combo Chart mapping median salary against skill demand likelihood._
   
 
 ---
@@ -32,18 +32,20 @@ This project delivers an interactive data analysis of data analytics and enginee
 Evaluates which technical tools appear most frequently in job descriptions across the global dataset.
 
 
-![Horizontal ranking of most frequently requested technical skills](./visuals/project_21.gif)
+![Horizontal ranking of most frequently requested technical skills](./visuals/project21.gif)
 
+_Figure 2: Horizontal ranking of most frequently requested technical skill._
 
   
 ---
 
-### 2. Compensation vs. Skill Density Correlation
+##2. Compensation vs. Skill Density Correlation
 Analyzes whether requiring a higher number of technical skills correlates directly with increased pay across distinct job roles.
 
 
-![Scatter plot of skill counts against median salary]((./visuals/project24.gif)) 
-# Figure 3: Correlation Analysis — Scatter plot with linear regression trendlines mapping requested skill counts to median salary. 
+![Scatter plot of skill counts against median salary](./visuals/project24.gif)
+
+_Figure 3: Correlation Analysis — Scatter plot with linear regression trendlines mapping requested skill counts to median salary._
 
 
 ---
@@ -51,8 +53,9 @@ Analyzes whether requiring a higher number of technical skills correlates direct
 ### 3. Regional Compensation Benchmarks (US vs. UAE)
 Presents cross-border salary comparisons for key roles, allowing granular filtering by job title and location.
 
- !(./visuals/project23.gif)
-  # Figure 4: Regional Analysis — Multi-column Pivot Table comparing US vs. UAE median pay distributions.
+ ![US vs UAE median salary comparison](./visuals/project23.gif)
+ 
+_Figure 4: Regional Analysis — Multi-column Pivot Table comparing US vs. UAE median pay distributions._
 
 ---
 
@@ -79,8 +82,9 @@ Presents cross-border salary comparisons for key roles, allowing granular filter
 
 ## 📬 Contact & Connect
 
-If you have questions about this project or want to connect:
-
+**If you have questions about this project or want to connect:**
+* **Portfolio Maintainer:** Hazem Saeed Rezk
 * **LinkedIn:** [Hazem Saeed Rezk](https://www.linkedin.com/in/)
 * **GitHub:** [hazem-spec2020](https://github.com/hazem-spec2020)
 * **Email:** [hazemsaeedrezk@gmail.com](mailto:hazemsaeedrezk@gmail.com)
+* **Location:** Alexandria-Egypt / Remote Ready
