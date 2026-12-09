@@ -28,7 +28,7 @@ Welcome! This repository serves as a comprehensive showcase of data analysis cap
   * Interactive KPI cards and dynamic PivotCharts.
   * Multi-field slicers for real-time filtering across roles and regions.
   * Dynamic lookup logic using modern lookup functions (`XLOOKUP`).
-* **[📁 View Project 1 Folder & Documentation](/PROJECT 1/project_1_readme.md)**
+* **[📁 View Project 1 Folder & Documentation](PROJECT%201/project_1_readme.md)**
 
 ---
 
@@ -39,7 +39,7 @@ Welcome! This repository serves as a comprehensive showcase of data analysis cap
   * Automated ETL pipeline using **Power Query** (unpivoting, merging datasets, data hygiene).
   * Relational Data Model established inside **Power Pivot**.
   * Custom **DAX Calculated Columns & Measures** for advanced metrics (e.g., Median Salary by Skill, Country-level Benchmarks).
-* **[📁 View Project 2 Folder & Documentation](PROJECT 2/readme.md)**
+* **[📁 View Project 2 Folder & Documentation](PROJECT%202/readme.md)**
 
 ---
 
