@@ -11,7 +11,7 @@ This project delivers an interactive data analysis of data analytics and enginee
 
 ![Executive Dashboard](./visuals/project22.gif)
 
-## Figure 1: Executive Dashboard — Dual-axis Combo Chart mapping median salary against skill demand likelihood.
+_Figure 1: Executive Dashboard — Dual-axis Combo Chart mapping median salary against skill demand likelihood._
   
 
 ---
@@ -34,16 +34,17 @@ Evaluates which technical tools appear most frequently in job descriptions acros
 
 ![Horizontal ranking of most frequently requested technical skills](./visuals/project21.gif)
 
+_Figure 2: Horizontal ranking of most frequently requested technical skill._
 
   
 ---
 
-### 2. Compensation vs. Skill Density Correlation
+##2. Compensation vs. Skill Density Correlation
 Analyzes whether requiring a higher number of technical skills correlates directly with increased pay across distinct job roles.
 
 
 ![Scatter plot of skill counts against median salary](./visuals/project24.gif)
-# Figure 3: Correlation Analysis — Scatter plot with linear regression trendlines mapping requested skill counts to median salary. 
+_Figure 3: Correlation Analysis — Scatter plot with linear regression trendlines mapping requested skill counts to median salary._
 
 
 ---
@@ -52,7 +53,7 @@ Analyzes whether requiring a higher number of technical skills correlates direct
 Presents cross-border salary comparisons for key roles, allowing granular filtering by job title and location.
 
  ![US vs UAE median salary comparison](./visuals/project23.gif)
-  # Figure 4: Regional Analysis — Multi-column Pivot Table comparing US vs. UAE median pay distributions.
+_Figure 4: Regional Analysis — Multi-column Pivot Table comparing US vs. UAE median pay distributions._
 
 ---
 
