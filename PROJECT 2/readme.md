@@ -44,6 +44,7 @@ Analyzes whether requiring a higher number of technical skills correlates direct
 
 
 ![Scatter plot of skill counts against median salary](./visuals/project24.gif)
+
 _Figure 3: Correlation Analysis — Scatter plot with linear regression trendlines mapping requested skill counts to median salary._
 
 
@@ -53,6 +54,7 @@ _Figure 3: Correlation Analysis — Scatter plot with linear regression trendlin
 Presents cross-border salary comparisons for key roles, allowing granular filtering by job title and location.
 
  ![US vs UAE median salary comparison](./visuals/project23.gif)
+ 
 _Figure 4: Regional Analysis — Multi-column Pivot Table comparing US vs. UAE median pay distributions._
 
 ---
