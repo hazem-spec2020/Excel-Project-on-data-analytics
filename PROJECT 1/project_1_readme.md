@@ -1,7 +1,7 @@
 # 📊 Project 1: Data Job Salary Interactive Dashboard
 
 ## 📌 Executive Summary
-This project focuses on converting raw, multi-attribute data analyst compensation records into an **interactive executive dashboard** in Microsoft Excel. The goal of this analysis is to provide job seekers, hiring managers, and recruiters with clear insights into salary distributions, top-paying job titles, and geographical compensation benchmarks across the data analytics domain.
+> This project focuses on converting raw, multi-attribute data analyst compensation records into an **interactive executive dashboard** in Microsoft Excel. The goal of this analysis is to provide job seekers, hiring managers, and recruiters with clear insights into salary distributions, top-paying job titles, and geographical compensation benchmarks across the data analytics domain.
 
 ---
 ![alt text](<project_1(data science salary calaculator).gif>)
