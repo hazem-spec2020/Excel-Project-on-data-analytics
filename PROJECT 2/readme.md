@@ -19,7 +19,7 @@ _Figure 1: Executive Dashboard — Dual-axis Combo Chart mapping median salary a
 ## 🔑 Key Features & Technical Highlights
 
 * **Automated Data Pipelines (ETL):** Cleaned, restructured, and transformed multi-table data using **Power Query** and custom **M Language** formulas.
-* **Dimensional Data Modeling:** Built a robust **Star Schema** with bi-directional relationships connecting job postings, skill lookups, and geographic dimensions.
+* **Dimensional Data Modeling:** Built a robust **Star Schema** with single directional relationships connecting job postings, skill lookups, and geographic dimensions.
 ![alt text](<pivot relations.png>)
 * **Custom DAX Measures:** Implemented dynamic calculations (`CALCULATE`, `DIVIDE`, `ALL`, `FILTER`) for salary medians, skill frequency ratios, and regional benchmarks.
 * **Interactive Visualizations:** Designed custom dual-axis combo charts, scatter plots with regression trendlines, horizontal ranking bars, and multi-slicer filtering controls.
