@@ -39,7 +39,7 @@ _Figure 2: Horizontal ranking of most frequently requested technical skill._
   
 ---
 
-##2. Compensation vs. Skill Density Correlation
+## 2. Compensation vs. Skill Density Correlation
 Analyzes whether requiring a higher number of technical skills correlates directly with increased pay across distinct job roles.
 
 
