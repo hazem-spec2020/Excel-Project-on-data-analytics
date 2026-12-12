@@ -1,10 +1,11 @@
 # Advanced Excel & Data Analytics Portfolio
-
+---
+> Welcome! This repository serves as a comprehensive showcase of data analysis capabilities using **Microsoft Excel**, **Power Query**, **Power Pivot**, and **DAX**, structured around real-world data job market analysis based on Luke Barousse's Advanced Excel Analytics curriculum.
+---
 
 ![Project Banner](Project%20Banner.gif)
 
-Welcome! This repository serves as a comprehensive showcase of data analysis capabilities using **Microsoft Excel**, **Power Query**, **Power Pivot**, and **DAX**, structured around real-world data job market analysis based on Luke Barousse's Advanced Excel Analytics curriculum.
----
+
 
 ## 🛠️ Technical Skill Matrix
 
@@ -28,7 +29,7 @@ Welcome! This repository serves as a comprehensive showcase of data analysis cap
   * Interactive KPI cards and dynamic PivotCharts.
   * Multi-field slicers for real-time filtering across roles and regions.
   * Dynamic lookup logic using modern lookup functions (`XLOOKUP`).
-* **[📁 View Project 1 Folder & Documentation](/PROJECT%201/readme1.md)**
+* **[📁 View Project 1 Folder & Documentation](PROJECT%201/project_1_readme.md)**
 
 ---
 
@@ -39,7 +40,7 @@ Welcome! This repository serves as a comprehensive showcase of data analysis cap
   * Automated ETL pipeline using **Power Query** (unpivoting, merging datasets, data hygiene).
   * Relational Data Model established inside **Power Pivot**.
   * Custom **DAX Calculated Columns & Measures** for advanced metrics (e.g., Median Salary by Skill, Country-level Benchmarks).
-* **[📁 View Project 2 Folder & Documentation](/PROJECT%202/readme2.md)**
+* **[📁 View Project 2 Folder & Documentation](PROJECT%202/readme.md)**
 
 ---
 
